@@ -1,0 +1,14 @@
+Inputs/
+inputs/
+*.tif
+*.tiff
+*.r16
+*.npy
+*.npz
+runs/
+showcase_runs/
+vendor/
+.venv/
+__pycache__/
+*.pyc
+.env

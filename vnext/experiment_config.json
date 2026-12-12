@@ -1,0 +1,30 @@
+{
+  "schema": "tlr.terrain_forge.vnext.experiment.v1",
+  "working_resolution_m": 2,
+  "coarse_control_resolution_m": 30,
+  "holdout_window_m": 384,
+  "global_extent_m": 16000,
+  "development_tile_m": 4000,
+  "source_paths": {
+    "cop30_root": "Inputs/COP30",
+    "norwegian_1m_root": "Inputs"
+  },
+  "dem_classifications": [
+    "mountain_ridge",
+    "cliff_wall",
+    "cirque",
+    "gully",
+    "rocky_coast",
+    "lowland",
+    "harbor_shelf"
+  ],
+  "rules": {
+    "keep_sources_immutable": true,
+    "reference_image_is_not_elevation": true,
+    "source_overlap_requires_coherent_georeference": true,
+    "allow_noncoincident_analogs_for_residual_only": true,
+    "compare_against_withheld_1m_truth": true,
+    "no_unreal_import": true,
+    "no_random_noise_detail": true
+  }
+}

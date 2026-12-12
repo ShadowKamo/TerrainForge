@@ -1,0 +1,928 @@
+{
+  "schema": 1,
+  "world_extent_m": 16000,
+  "preview_resolution": 4033,
+  "detailed_resolution": 8129,
+  "logical_authoring_region_m": 500,
+  "planned_import_tiles_per_axis": 8,
+  "coordinate_frame": "northwest raster origin, +X east, +Y south, elevations in metres",
+  "sea_level_m": 0,
+  "export_r16_z_scale": 1100,
+  "source_dem_catalog": {
+    "slogen": "wcs (5)*.tiff",
+    "lenangstind": "wcs (4)*.tiff",
+    "stetind": "wcs (3)*.tiff",
+    "slogen_broad": "93ad9186-16fd-4306-90c5-60ae21a10c0e*.tiff",
+    "svolvaer_broad": "7b1db239-d1bf-474d-b1d1-ce919429639e*.tiff",
+    "reine_broad": "f0aafdec-29ee-48c4-9430-96643aaa54df*.tiff",
+    "lenangstind_broad": "f49d3ea8-4806-4fc0-90fe-8e2f71b48ea5*.tiff"
+  },
+  "worlds": {
+    "A": {
+      "name": "Heritage reconstruction",
+      "seed": 26112301,
+      "coastline_mode": "historical_9tile_landmask",
+      "coast_jag_m": 65,
+      "dem_sites": [
+        {
+          "source": "lenangstind",
+          "center": [
+            0.44,
+            0.4
+          ],
+          "radius_m": 1250,
+          "strength": 0.8,
+          "gain": 0.9,
+          "turn_deg": -18
+        },
+        {
+          "source": "slogen",
+          "center": [
+            0.75,
+            0.45
+          ],
+          "radius_m": 1500,
+          "strength": 0.78,
+          "gain": 1.06,
+          "turn_deg": 32
+        },
+        {
+          "source": "stetind",
+          "center": [
+            0.63,
+            0.36
+          ],
+          "radius_m": 850,
+          "strength": 0.66,
+          "gain": 0.85,
+          "turn_deg": -10
+        }
+      ],
+      "ridges": [
+        [
+          0.2,
+          0.31,
+          0.4,
+          0.42,
+          930,
+          670
+        ],
+        [
+          0.56,
+          0.24,
+          0.75,
+          0.33,
+          1050,
+          750
+        ],
+        [
+          0.59,
+          0.58,
+          0.74,
+          0.68,
+          680,
+          620
+        ]
+      ],
+      "valleys": [
+        [
+          0.38,
+          0.4,
+          0.43,
+          0.55,
+          260
+        ],
+        [
+          0.7,
+          0.31,
+          0.71,
+          0.46,
+          280
+        ]
+      ],
+      "poi_anchors": [
+        {
+          "name": "Harbor",
+          "xy": [
+            0.47,
+            0.4
+          ],
+          "role": "tiered_waterfront"
+        },
+        {
+          "name": "House ridge",
+          "xy": [
+            0.44,
+            0.33
+          ],
+          "role": "overlook"
+        }
+      ]
+    },
+    "B": {
+      "name": "Requirements first",
+      "seed": 26112302,
+      "coastline_mode": "polygons",
+      "polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.51,
+            0
+          ],
+          [
+            0.5,
+            0.1
+          ],
+          [
+            0.37,
+            0.18
+          ],
+          [
+            0.23,
+            0.27
+          ],
+          [
+            0.1,
+            0.4
+          ],
+          [
+            0,
+            0.4
+          ]
+        ],
+        [
+          [
+            0.22,
+            0.23
+          ],
+          [
+            0.35,
+            0.17
+          ],
+          [
+            0.52,
+            0.2
+          ],
+          [
+            0.6,
+            0.3
+          ],
+          [
+            0.6,
+            0.5
+          ],
+          [
+            0.52,
+            0.67
+          ],
+          [
+            0.39,
+            0.7
+          ],
+          [
+            0.27,
+            0.62
+          ],
+          [
+            0.19,
+            0.46
+          ]
+        ],
+        [
+          [
+            0.51,
+            0.14
+          ],
+          [
+            0.66,
+            0.09
+          ],
+          [
+            0.78,
+            0.2
+          ],
+          [
+            0.84,
+            0.38
+          ],
+          [
+            0.75,
+            0.5
+          ],
+          [
+            0.58,
+            0.47
+          ]
+        ],
+        [
+          [
+            0.58,
+            0.59
+          ],
+          [
+            0.78,
+            0.55
+          ],
+          [
+            0.87,
+            0.71
+          ],
+          [
+            0.75,
+            0.87
+          ],
+          [
+            0.59,
+            0.82
+          ],
+          [
+            0.53,
+            0.68
+          ]
+        ],
+        [
+          [
+            0.14,
+            0.69
+          ],
+          [
+            0.36,
+            0.67
+          ],
+          [
+            0.45,
+            0.82
+          ],
+          [
+            0.39,
+            0.95
+          ],
+          [
+            0.2,
+            0.91
+          ]
+        ]
+      ],
+      "coast_jag_m": 140,
+      "dem_sites": [
+        {
+          "source": "lenangstind",
+          "center": [
+            0.36,
+            0.36
+          ],
+          "radius_m": 1200,
+          "strength": 0.9,
+          "gain": 0.99,
+          "turn_deg": -24
+        },
+        {
+          "source": "slogen",
+          "center": [
+            0.7,
+            0.31
+          ],
+          "radius_m": 1350,
+          "strength": 0.84,
+          "gain": 1.07,
+          "turn_deg": 25
+        },
+        {
+          "source": "stetind",
+          "center": [
+            0.58,
+            0.2
+          ],
+          "radius_m": 920,
+          "strength": 0.72,
+          "gain": 0.84,
+          "turn_deg": 20
+        }
+      ],
+      "ridges": [
+        [
+          0.27,
+          0.27,
+          0.47,
+          0.4,
+          980,
+          640
+        ],
+        [
+          0.6,
+          0.2,
+          0.76,
+          0.36,
+          1180,
+          690
+        ],
+        [
+          0.62,
+          0.62,
+          0.76,
+          0.76,
+          550,
+          540
+        ]
+      ],
+      "valleys": [
+        [
+          0.35,
+          0.32,
+          0.44,
+          0.52,
+          240
+        ],
+        [
+          0.67,
+          0.31,
+          0.73,
+          0.42,
+          230
+        ]
+      ],
+      "poi_anchors": [
+        {
+          "name": "Port Morrow",
+          "xy": [
+            0.41,
+            0.54
+          ],
+          "role": "tiered_harbor"
+        },
+        {
+          "name": "House overlook",
+          "xy": [
+            0.35,
+            0.35
+          ],
+          "role": "ridge"
+        },
+        {
+          "name": "Mine",
+          "xy": [
+            0.61,
+            0.25
+          ],
+          "role": "multi_bench_mine"
+        },
+        {
+          "name": "Highland Town",
+          "xy": [
+            0.74,
+            0.4
+          ],
+          "role": "terraced_town"
+        },
+        {
+          "name": "Greywake",
+          "xy": [
+            0.54,
+            0.61
+          ],
+          "role": "water_anchor"
+        }
+      ],
+      "protected_water_zones": [
+        {
+          "name": "Mirage dynamic reserve",
+          "center": [
+            0.12,
+            0.9
+          ],
+          "radius_m": 1200
+        }
+      ]
+    },
+    "C": {
+      "name": "Freeform coastal mountains",
+      "seed": 26112303,
+      "coastline_mode": "polygons",
+      "polygons": [
+        [
+          [
+            0.03,
+            0
+          ],
+          [
+            0.52,
+            0
+          ],
+          [
+            0.55,
+            0.12
+          ],
+          [
+            0.4,
+            0.21
+          ],
+          [
+            0.2,
+            0.24
+          ],
+          [
+            0.06,
+            0.35
+          ],
+          [
+            0,
+            0.3
+          ]
+        ],
+        [
+          [
+            0.11,
+            0.36
+          ],
+          [
+            0.29,
+            0.28
+          ],
+          [
+            0.43,
+            0.39
+          ],
+          [
+            0.45,
+            0.61
+          ],
+          [
+            0.32,
+            0.71
+          ],
+          [
+            0.15,
+            0.6
+          ]
+        ],
+        [
+          [
+            0.47,
+            0.2
+          ],
+          [
+            0.65,
+            0.17
+          ],
+          [
+            0.78,
+            0.28
+          ],
+          [
+            0.82,
+            0.49
+          ],
+          [
+            0.7,
+            0.6
+          ],
+          [
+            0.53,
+            0.53
+          ]
+        ],
+        [
+          [
+            0.46,
+            0.67
+          ],
+          [
+            0.66,
+            0.59
+          ],
+          [
+            0.78,
+            0.66
+          ],
+          [
+            0.81,
+            0.86
+          ],
+          [
+            0.67,
+            0.98
+          ],
+          [
+            0.49,
+            0.93
+          ]
+        ],
+        [
+          [
+            0.82,
+            0.26
+          ],
+          [
+            0.96,
+            0.23
+          ],
+          [
+            0.99,
+            0.39
+          ],
+          [
+            0.92,
+            0.5
+          ],
+          [
+            0.84,
+            0.46
+          ]
+        ]
+      ],
+      "coast_jag_m": 190,
+      "dem_sites": [
+        {
+          "source": "slogen",
+          "center": [
+            0.62,
+            0.36
+          ],
+          "radius_m": 1600,
+          "strength": 0.93,
+          "gain": 1.15,
+          "turn_deg": -19
+        },
+        {
+          "source": "lenangstind",
+          "center": [
+            0.27,
+            0.47
+          ],
+          "radius_m": 1260,
+          "strength": 0.86,
+          "gain": 1.01,
+          "turn_deg": 38
+        },
+        {
+          "source": "stetind",
+          "center": [
+            0.65,
+            0.77
+          ],
+          "radius_m": 930,
+          "strength": 0.77,
+          "gain": 0.92,
+          "turn_deg": -11
+        }
+      ],
+      "ridges": [
+        [
+          0.15,
+          0.44,
+          0.37,
+          0.55,
+          1020,
+          520
+        ],
+        [
+          0.57,
+          0.28,
+          0.76,
+          0.45,
+          1370,
+          620
+        ],
+        [
+          0.53,
+          0.75,
+          0.75,
+          0.78,
+          790,
+          540
+        ]
+      ],
+      "valleys": [
+        [
+          0.25,
+          0.47,
+          0.34,
+          0.63,
+          250
+        ],
+        [
+          0.66,
+          0.32,
+          0.71,
+          0.52,
+          260
+        ]
+      ],
+      "poi_anchors": [
+        {
+          "name": "Cove settlement",
+          "xy": [
+            0.32,
+            0.58
+          ],
+          "role": "tiered_fishing_village"
+        }
+      ]
+    },
+    "D": {
+      "name": "Karelski peninsula entire image 16km",
+      "seed": 26112304,
+      "coastline_mode": "polygons",
+      "polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.18
+          ],
+          [
+            0.78,
+            0.2
+          ],
+          [
+            0.63,
+            0.24
+          ],
+          [
+            0.41,
+            0.17
+          ],
+          [
+            0.22,
+            0.24
+          ],
+          [
+            0,
+            0.36
+          ]
+        ],
+        [
+          [
+            0,
+            0.29
+          ],
+          [
+            0.25,
+            0.28
+          ],
+          [
+            0.31,
+            0.47
+          ],
+          [
+            0.26,
+            0.65
+          ],
+          [
+            0.34,
+            0.78
+          ],
+          [
+            0.17,
+            0.88
+          ],
+          [
+            0,
+            0.82
+          ]
+        ],
+        [
+          [
+            0.29,
+            0.27
+          ],
+          [
+            0.4,
+            0.22
+          ],
+          [
+            0.62,
+            0.23
+          ],
+          [
+            0.75,
+            0.35
+          ],
+          [
+            0.78,
+            0.51
+          ],
+          [
+            0.69,
+            0.63
+          ],
+          [
+            0.53,
+            0.69
+          ],
+          [
+            0.37,
+            0.63
+          ],
+          [
+            0.32,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            0.75
+          ],
+          [
+            0.2,
+            0.72
+          ],
+          [
+            0.35,
+            0.8
+          ],
+          [
+            0.55,
+            0.75
+          ],
+          [
+            0.67,
+            0.89
+          ],
+          [
+            0.72,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0.78,
+            0.23
+          ],
+          [
+            0.89,
+            0.19
+          ],
+          [
+            0.93,
+            0.29
+          ],
+          [
+            0.87,
+            0.38
+          ]
+        ],
+        [
+          [
+            0.81,
+            0.52
+          ],
+          [
+            0.94,
+            0.47
+          ],
+          [
+            0.99,
+            0.55
+          ],
+          [
+            0.96,
+            0.68
+          ],
+          [
+            0.87,
+            0.7
+          ]
+        ]
+      ],
+      "coast_jag_m": 115,
+      "dem_sites": [
+        {
+          "source": "lenangstind",
+          "center": [
+            0.16,
+            0.11
+          ],
+          "radius_m": 1550,
+          "strength": 0.9,
+          "gain": 1.15,
+          "turn_deg": -8
+        },
+        {
+          "source": "slogen",
+          "center": [
+            0.56,
+            0.47
+          ],
+          "radius_m": 1360,
+          "strength": 0.84,
+          "gain": 1.06,
+          "turn_deg": 22
+        },
+        {
+          "source": "stetind",
+          "center": [
+            0.56,
+            0.83
+          ],
+          "radius_m": 1150,
+          "strength": 0.72,
+          "gain": 0.83,
+          "turn_deg": -13
+        }
+      ],
+      "ridges": [
+        [
+          0.08,
+          0.14,
+          0.3,
+          0.27,
+          1170,
+          740
+        ],
+        [
+          0.42,
+          0.37,
+          0.68,
+          0.55,
+          880,
+          680
+        ],
+        [
+          0.5,
+          0.79,
+          0.65,
+          0.91,
+          650,
+          490
+        ]
+      ],
+      "valleys": [
+        [
+          0.39,
+          0.36,
+          0.49,
+          0.55,
+          280
+        ],
+        [
+          0.49,
+          0.83,
+          0.57,
+          0.72,
+          230
+        ]
+      ],
+      "poi_anchors": [
+        {
+          "name": "Central peninsula settlement",
+          "xy": [
+            0.48,
+            0.47
+          ],
+          "role": "tiered_town"
+        },
+        {
+          "name": "Mining complex",
+          "xy": [
+            0.72,
+            0.62
+          ],
+          "role": "multi_bench_mine"
+        },
+        {
+          "name": "Northern contaminated complex",
+          "xy": [
+            0.87,
+            0.12
+          ],
+          "role": "hazard_site"
+        },
+        {
+          "name": "Southern naval ruins",
+          "xy": [
+            0.84,
+            0.87
+          ],
+          "role": "port_ruins"
+        }
+      ],
+      "protected_water_zones": [
+        {
+          "name": "Mirage dynamic reserve",
+          "center": [
+            0.94,
+            0.46
+          ],
+          "radius_m": 600
+        }
+      ]
+    }
+  }
+}
